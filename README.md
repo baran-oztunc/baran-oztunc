@@ -13,20 +13,34 @@
 <!-- SOCIAL MEDIA -->
 
 <p align="center">
-  <a href="https://github.com/baran-oztunc">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-  </a>
-  <a href="https://www.linkedin.com/in/baran-öztunç-b64546453">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
-  </a>
-  <a href="mailto:baranoztunc3131@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
-  </a>
-  <a href="https://www.instagram.com/baranoztunc_/">
-    <img src="https://img.shields.io/badge/İnstagram-E4405F?style=for-the-badgge&logo=instagram&logoColor=white"/>
-    <a/>
-</p>
 
+  <a href="https://www.instagram.com/baranoztunc_/">
+    <img src="https://skillicons.dev/icons?i=instagram"
+         width="45" height="45" alt="Instagram"/>
+  </a>
+
+  &nbsp;&nbsp;
+
+  <a href="https://www.linkedin.com/in/baran-öztunç-b64546453/">
+    <img src="https://skillicons.dev/icons?i=linkedin"
+         width="45" height="45" alt="LinkedIn"/>
+  </a>
+
+  &nbsp;&nbsp;
+
+  <a href="mailto:baranoztunc3131@gmail.com"">
+    <img src="https://skillicons.dev/icons?i=gmail"
+         width="45" height="45" alt="Gmail"/>
+  </a>
+
+  &nbsp;&nbsp;
+
+  <a href="https://github.com/baran-oztunc">
+    <img src="https://skillicons.dev/icons?i=github"
+         width="45" height="45" alt="GitHub"/>
+  </a>
+
+</p>
 ---
 
 ## 👨‍💻 Hakkımda
@@ -97,5 +111,13 @@
 </p>
 
 <!-- FOOTER -->
+
+---
+
+## 📈 GitHub Activity Graph
+
+<p align="center">
+  <img width="100%" src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=baran-oztunc&bg_color=0d1117&color=dc2626&line=dc2626&point=ffffff&area=true&area_color=991b1b&hide_border=true&custom_title=Baran%20Oztunc%20Contribution%20Graph" alt="GitHub Activity Graph"/>
+</p>
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:450A0A,50:991B1B,100:DC2626&height=120&section=footer"/>
