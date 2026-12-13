@@ -13,35 +13,21 @@
 <!-- SOCIAL MEDIA -->
 
 <p align="center">
-
-  <a href="https://www.instagram.com/baranoztunc_/">
-    <img src="https://skillicons.dev/icons?i=instagram"
-         width="45" height="45" alt="Instagram"/>
-  </a>
-
-  &nbsp;&nbsp;
-
-  <a href="https://www.linkedin.com/in/baran-öztunç-b64546453/">
-    <img src="https://skillicons.dev/icons?i=linkedin"
-         width="45" height="45" alt="LinkedIn"/>
-  </a>
-
-  &nbsp;&nbsp;
-
-  <a href="mailto:baranoztunc3131@gmail.com"">
-    <img src="https://skillicons.dev/icons?i=gmail"
-         width="45" height="45" alt="Gmail"/>
-  </a>
-
-  &nbsp;&nbsp;
-
   <a href="https://github.com/baran-oztunc">
-    <img src="https://skillicons.dev/icons?i=github"
-         width="45" height="45" alt="GitHub"/>
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
   </a>
-
+  <a href="https://www.linkedin.com/in/baran-öztunç-b64546453/">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
+  </a>
+  <a href="mailto:baranoztunc3131@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
+  </a>
+  <a href="https://www.instagram.com/baranoztunc_/">
+  <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/>
+</a>
 </p>
----
+
+
 
 ## 👨‍💻 Hakkımda
 
